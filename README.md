@@ -78,7 +78,7 @@ relation.fit_maximum_posterior()
 relation.run_mcmc(n_walkers=64, n_steps=20000, burnin=1000)   #the settings of the paper
 ```
 
-The maximum-posterior fit takes about 20 seconds. The MCMC with the settings of the paper takes hours; a shorter chain is enough to try it.
+The maximum-posterior fit takes about 20 seconds. The MCMC with the settings of the paper takes hours.
 
 To fit a different sample, pass a frame with the same columns:
 
@@ -98,10 +98,3 @@ To fit a different sample, pass a frame with the same columns:
 
 `examples/quickstart.ipynb` runs all of the above.
 
-## Tests
-
-```bash
-pytest tests
-```
-
-checks the shipped coefficients, intrinsic scatters and the predicted radius and mass of the Sun against the values printed in the paper.
