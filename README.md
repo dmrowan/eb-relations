@@ -94,7 +94,7 @@ To fit a different sample, pass a frame with the same columns:
 | `logR`, `logR_err` | $\log_{10}$ radius in solar units |
 | `logM`, `logM_err` | $\log_{10}$ mass in solar units |
 
-`component` in the shipped sample is for reference and is not used by the fit.
+`component` and `period` (the orbital period in days) in the shipped sample are for reference and are not used by the fit.
 
 `examples/quickstart.ipynb` runs all of the above.
 
